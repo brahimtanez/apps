@@ -37,7 +37,7 @@
     "ad_status": "on",
     "ad_type": "applovin_max",
     "backup_ads": "none",
-    "interstitial_ad_interval": 3,
+    "interstitial_ad_interval": 1,
     "native_ad_interval": 12,
     "native_ad_index": 12,
     
